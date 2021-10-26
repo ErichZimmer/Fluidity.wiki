@@ -1,6 +1,6 @@
 OpenPIV-python GUI is a Graphical User Interphase (GUI), providing fast and efficient workflow for evaluating and post-processing particle image velocimetry (PIV) images or results.
 
-### Features:
+### Features
 + Works with a wide range of image types (except RGB)
 + Custom image frequencing
 + Extensive image pre-processing
