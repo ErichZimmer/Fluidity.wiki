@@ -11,8 +11,9 @@ This GUI was developed hastily for a PIV project and thus has many bugs.
 + Interactive calibration
 + High precision processing using iterative image deformation
 + 3 subpixel estimators (gaussian, parabolic, centroid)
-+ Ensemble correlation (currently only single pass)
++ Ensemble correlation with iterative image deformation
++ Average all results (excluding ensemble correlation)
 + Parallel batch processing
-+ Multiple post-processing options
++ Extensive post-processing
 + Import vectors for post-processing
 + No proprietary environments
