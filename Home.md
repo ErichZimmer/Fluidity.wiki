@@ -12,6 +12,7 @@ This GUI was developed hastily for a PIV project and thus has many bugs.
 + High precision processing using iterative image deformation
 + 3 subpixel estimators (gaussian, parabolic, centroid)
 + Ensemble correlation with iterative image deformation
++ Rectangular interrogation windows supported (50% slower than square windows)
 + Average all results (excluding ensemble correlation)
 + Parallel batch processing
 + Extensive post-processing
