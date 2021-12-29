@@ -4,7 +4,9 @@
 + [Introduction](https://github.com/ErichZimmer/Fluidity/wiki)
 </details>
 <details>
-<summary>Pre-processing</summary>
+<summary>Image pre-processing</summary>
 
 + [Background removal](https://github.com/ErichZimmer/Fluidity/wiki/Image-background-removal)
++ [Contrast enhancement](https://github.com/ErichZimmer/Fluidity/wiki/Image-contrast-enhancement)
 </details>
+
