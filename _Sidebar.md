@@ -8,5 +8,6 @@
 
 + [Background removal](https://github.com/ErichZimmer/Fluidity/wiki/Image-background-removal)
 + [Contrast enhancement](https://github.com/ErichZimmer/Fluidity/wiki/Image-contrast-enhancement)
++ [Rectification](https://github.com/ErichZimmer/Fluidity/wiki/Image-rectification)
 </details>
 
