@@ -1,1 +1,0 @@
-This is where image pre-processing would go.
