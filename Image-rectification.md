@@ -1,0 +1,1 @@
+This is where transformations and image rectification (calibration) would be.
