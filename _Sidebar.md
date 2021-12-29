@@ -1,5 +1,5 @@
 <details>
-<summary>Theory</summary>
+<summary>Introduction</summary>
 
 + [Introduction](https://github.com/ErichZimmer/Fluidity/wiki)
 </details>
